@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+.DS_Store
+*.log
+_list_repos.py
+public/audit
+.vercel
+.env*.local
+data/messages.json
+*.tsbuildinfo
+update.py
+
+.vercel
