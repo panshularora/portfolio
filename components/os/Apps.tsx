@@ -129,7 +129,7 @@ function ProjectsNote({ onOpen }: { onOpen: (slug: string) => void }) {
             <h3>{s.name}</h3>
             <p>{s.summary}</p>
             <div className="tags">{s.stack.map((t) => <span key={t}>{t}</span>)}</div>
-            <div className="links"><a href={s.href} target="_blank" rel="noreferrer">Repo</a></div>
+            {s.href ? <div className="links"><a href={s.href} target="_blank" rel="noreferrer">Repo</a></div> : null}
           </article>
         ))}
         {archive.map((s) => (
@@ -137,7 +137,7 @@ function ProjectsNote({ onOpen }: { onOpen: (slug: string) => void }) {
             <p className="meta">{s.year} · {s.kind}</p>
             <h3>{s.name}</h3>
             <p>{s.stack}</p>
-            <div className="links"><a href={s.href} target="_blank" rel="noreferrer">Open</a></div>
+            {s.href ? <div className="links"><a href={s.href} target="_blank" rel="noreferrer">Open</a></div> : null}
           </article>
         ))}
       </div>
@@ -302,8 +302,8 @@ export function ProjectApp({ slug }: { slug: string }) {
 export function GitHubApp() {
   const repos = [
     ...systems.filter((s) => s.repo).map((s) => ({ name: s.name, href: s.repo as string, note: s.outcome })),
-    ...extraProjects.map((s) => ({ name: s.name, href: s.href, note: s.summary })),
-    ...archive.filter((s) => s.href.includes("github.com")).map((s) => ({ name: s.name, href: s.href, note: s.stack })),
+    ...extraProjects.filter((s) => s.href).map((s) => ({ name: s.name, href: s.href as string, note: s.summary })),
+    ...archive.filter((s) => s.href?.includes("github.com")).map((s) => ({ name: s.name, href: s.href as string, note: s.stack })),
   ];
   return (
     <>

@@ -155,7 +155,6 @@ export const systems: System[] = [
     summary:
       "Samsung Research Institute (SRI-B) PRISM research internship. A Python simulation framework for IoT device interaction across a tri-layer Edge–Fog–Cloud architecture. Models graph topology, Markov reliability chains, and M/M/1 queueing for device availability and failure recovery. Validated against the CASAS smart-home dataset. Includes an HTML analytics dashboard and 239+ automated tests.",
     stack: ["Python", "Markov Chains", "Queueing Theory", "CASAS", "NetworkX", "pytest", "HTML"],
-    repo: "https://github.com/panshularora/samsung",
     stages: [
       { id: "topo", label: "topology", detail: "Graph model of Edge–Fog–Cloud device network with configurable link weights." },
       { id: "markov", label: "reliability", detail: "Markov chains compute MTTF, MTTR, and steady-state availability per node." },
@@ -180,27 +179,28 @@ export const systems: System[] = [
   },
 ];
 
-export const archive = [
+// Leave href out when a project has no public repo or live site.
+export type ArchiveItem = { year: string; name: string; kind: string; stack: string; href?: string };
+
+export const archive: ArchiveItem[] = [
   {
     year: "2026",
     name: "NeuroRead CAD",
     kind: "assistive",
     stack: "Python",
-    href: "https://github.com/panshularora/NEUROREAD-CAD",
   },
   {
     year: "2026",
     name: "TravelAgent",
     kind: "agent",
     stack: "JavaScript",
-    href: "https://github.com/panshularora/TravelAgent",
   },
   {
     year: "2026",
     name: "Indian art form studio",
     kind: "graphics",
     stack: "TypeScript",
-    href: "https://github.com/panshularora/IndianArtForm-Jugalbandi",
+    href: "https://indian-art-form-jugalbandi.vercel.app",
   },
   {
     year: "2026",

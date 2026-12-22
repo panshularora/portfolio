@@ -31,7 +31,7 @@ ${timeline
 ${proof.map((p) => `- ${p.state.toUpperCase()} ${p.repo}: ${p.title} ${p.href}`).join("\n")}
 
 ## Archive
-${archive.map((a) => `- ${a.year} ${a.name} (${a.kind}) ${a.href}`).join("\n")}
+${archive.map((a) => `- ${a.year} ${a.name} (${a.kind})${a.href ? ` ${a.href}` : ""}`).join("\n")}
 `;
 
   return new Response(body, {

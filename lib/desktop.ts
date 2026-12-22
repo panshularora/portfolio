@@ -103,13 +103,14 @@ export const certificates = [
   { name: "Google Analytics Certification", issuer: "Skillshop", when: "Aug 2025" },
 ];
 
-export const extraProjects = [
+export type ExtraProject = { name: string; kind: string; year: string; summary: string; href?: string; stack: string[] };
+
+export const extraProjects: ExtraProject[] = [
   {
     name: "RAVEN",
     kind: "simulation",
     year: "2026",
     summary: "Industrial leak isolation for SRM 21MEO106T. Story-mode control room in the browser, Python 3.13 core, optional CoppeliaSim.",
-    href: "https://github.com/panshularora/RAVEN",
     stack: ["Python", "JavaScript"],
   },
   {
