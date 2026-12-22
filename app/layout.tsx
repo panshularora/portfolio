@@ -23,17 +23,20 @@ const mono = IBM_Plex_Mono({
   display: "swap",
 });
 
+// Used for canonical and social links. Change this if the site moves to its own domain.
+const siteUrl = "https://portfolio-fawn-chi-cv05x5627c.vercel.app";
+
 export const metadata: Metadata = {
   title: `${person.name} · ${person.role}`,
   description: person.sentence,
-  metadataBase: new URL("https://panshularora.com"),
+  metadataBase: new URL(siteUrl),
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title: `${person.name} · ${person.role}`,
     description: person.sentence,
-    url: "https://panshularora.com",
+    url: siteUrl,
     siteName: `${person.name} Portfolio`,
     locale: "en_US",
     type: "website",

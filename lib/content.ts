@@ -353,7 +353,7 @@ export const proof = [
     note: "capa should stop cleanly instead of dying when the default rules are absent.",
   },
   {
-    state: "open",
+    state: "merged",
     title: "Clean up prefetch workers on early consumer exit",
     repo: "AOSSIE-Org/OpenVerifiableLLM",
     href: "https://github.com/AOSSIE-Org/OpenVerifiableLLM/pull/308",
